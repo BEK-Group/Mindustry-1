@@ -5,7 +5,9 @@
 
 The automation tower defense RTS, written in Java.
 
-_[Trello Board](https://trello.com/b/aE2tcUwF/mindustry-40-plans)_  
+This repository tracks **Mindustry v8** (`version.properties`: number 8, type official).
+
+**Local build: 159.4** (built 2026-07-11; changelog covers 2026-05-18 → 2026-07-12): see [changelog-v158-v159.md](changelog-v158-v159.md) and [changelog-v159.4.md](changelog-v159.4.md).  
 _[Wiki](https://mindustrygame.github.io/wiki)_  
 _[Javadoc](https://mindustrygame.github.io/docs/)_ 
 
